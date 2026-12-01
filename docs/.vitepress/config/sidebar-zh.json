@@ -1,0 +1,11 @@
+[
+  { "text": "入门", "children": [
+    { "text": "认识 MossKB", "children": ["zh/01_introduction/readme.md", "zh/01_introduction/01_overview.md"] }
+  ] },
+  { "text": "工作流", "children": [
+    { "text": "多模态工作流", "children": ["zh/02_workflow/readme.md", "zh/02_workflow/01_video_generation.md", "zh/02_workflow/02_image_generation.md"] }
+  ] },
+  { "text": "参考", "children": [
+    { "text": "接口与支持", "children": ["zh/03_reference/readme.md", "zh/03_reference/01_search_api.md", "zh/03_reference/02_support.md"] }
+  ] }
+]
