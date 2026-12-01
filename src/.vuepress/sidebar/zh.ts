@@ -1,5 +1,6 @@
 import { sidebar } from "vuepress-theme-hope";
 
 export const zhSidebar = sidebar({
-  "/zh/": ["", "技术支持"],
+  "/zh/mosskb/": ["", "video-generation"],
+  "/zh/": ["", "技术支持", "mosskb/"],
 });
