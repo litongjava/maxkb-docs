@@ -5,6 +5,7 @@
 ## 生成能力
 
 - [文生视频与图生视频](./01_video_generation.md)：模型参数、首尾帧、异步任务、认证播放下载及真实验收。
+- [视频生成任务重启恢复](./08_video_task_recovery.md)：任务落库、心跳、后台接管与写回原问答记录。
 - [图片生成](./02_image_generation.md)：Base64/URL 响应、格式识别、私有附件及 JPEG/WebP 页面验收。
 
 ## 验收说明
