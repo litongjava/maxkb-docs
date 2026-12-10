@@ -15,4 +15,6 @@
 
 [图片生成节点真实供应商验收](./05_image_generation_real.md)记录百炼 `wanx2.1-t2i-turbo` 的异步任务、附件保存与实际出图。
 
+[语音合成与识别节点真实供应商验收](./06_speech_real.md)记录百炼 `qwen3-tts-flash` 合成 WAV、`qwen3-asr-flash` 识别同一段音频的完整往返。
+
 每篇分别列出模拟与真实结果。截图来自 dsb 实际运行页面，未验收项目保持明确标注。
